@@ -1,4 +1,4 @@
-# karnevvenkateswarlu10-lang
+# karnevenkateswarlu10-lang
 <h1 align="center">Hi 👋, I'm KARNE VENKATESWARLU</h1>
 <h3 align="center">A python full stack developer from India</h3>
 
